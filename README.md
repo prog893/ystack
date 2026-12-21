@@ -21,6 +21,19 @@ It rests on five habits:
 
 The section "Owner's standing decisions" starts almost empty. Each time the owner settles something ("cards never get coloured edges", "merge yourself once tests pass"), it goes there in one line, and from then on no agent asks again.
 
+## If you are an agent
+
+You were pointed here to set up or follow this agreement in a project.
+
+- **New project, or one without an AGENTS.md:** copy the three templates as described above. Fill each placeholder from what the repo already shows: the build and test commands, the stack, the hosting. Ask the owner only for what the repo cannot tell you, in one message, and delete sections that do not apply. Put the owner's answers into "Owner's standing decisions". Commit on a branch and open a PR.
+- **Project with its own AGENTS.md:** that file wins. Use ystack only to fill gaps, and propose any addition in a PR rather than editing rules quietly.
+- **Then work by the project's AGENTS.md.** Return to this repo only when a rule there is unclear. WHY.md gives the reason behind each rule.
+
+Roles, as the templates use them:
+- **Owner:** the human who decides and approves.
+- **Contributors:** agents and humans who change the repo.
+- **Users:** whoever runs what the project ships.
+
 ## Files
 
 | File | Read by | Holds |

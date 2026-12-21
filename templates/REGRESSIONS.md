@@ -19,7 +19,7 @@ Every reported defect lands here first as a failing test. The fix follows on the
 
 If an existing test already pins the defect, do not duplicate it. Add a row below that points at it.
 
-A defect that only shows on the owner's hardware may use a local check as its failing test (see AGENTS.md, Checks that need the owner's machine). Give it the same header and add a row below.
+A defect that only shows in a simulator or on real hardware may use a tier 2 or 3 check as its failing test (see AGENTS.md, Verification tiers). Give it the same header and add a row below.
 
 ## Index
 

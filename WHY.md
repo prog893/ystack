@@ -13,14 +13,15 @@ Each rule here prevents a failure that actually happened. Before dropping a rule
 
 ## Gate and tests
 
-- **One local gate defines done.** CI was once blocked by billing for days. A gate that runs locally kept work merging without it.
+- **One gate defines done, runnable locally.** CI was once blocked by billing for days. With the owner's agreement, a local gate whose results were posted to each PR kept work merging and left a record.
 - **Failing test first for every bug, before any fix.** A fix without a test that failed beforehand often fixed a different problem. A test that passes on the old code shows the bug was misread. The same test then keeps the bug from coming back.
 - **Flaky failures are named, not ignored.** An unnamed one-off failure can be a real race that a fix just made more likely.
 - **Noisy outcomes need samples and bounds.** Balance tuned on a handful of seeds swung from too easy to unwinnable. Judging it on a hundred seeds against written bounds kept it steady.
 - **Verify with a test, not by reading code.** Claims based on reading code were wrong often enough that every stated fact now needs a test or a measurement.
 - **Read actual state.** Guessing a review bot's or a queue's state from silence led to wrong timing estimates and wasted retries.
 - **Measure with real profilers.** A performance round based only on frame counters missed where the time went. Full traces showed it was pixel fill, not code, which changed which fixes made sense.
-- **Checks on the owner's hardware never block.** Some defects only show on real devices. Running those checks after merge, in a lane that cannot block merges, kept remote work moving.
+- **Three verification tiers.** Some defects only show in the real engine or on real devices (audio after backgrounding, zoom on double tap, a stale cache, real frame rates). Headless browsers missed them. A simulator caught most of them with no human involved, and only the rest needed the owner's hardware.
+- **Tier 2 and 3 checks never block.** Running them after merge, in a lane that cannot block merges, kept remote work moving.
 
 ## Agents and orchestration
 
@@ -40,5 +41,5 @@ Each rule here prevents a failure that actually happened. Before dropping a rule
 - **No process commentary.** Reflection on how the work went is noise to every reader of a commit or PR.
 - **No em or en dashes.** The owner's house style, enforced so that it never has to be raised again.
 - **Copy in another language comes from a native-language brief.** Every line translated from English was rejected as unnatural. Lines from an agent briefed in the target language were accepted.
-- **Taste calls get pictures.** Decisions about looks made from descriptions were reversed once the result was seen. A side-by-side comparison settled them in one round.
+- **Look-and-feel calls get pictures.** Decisions about looks made from descriptions were reversed once the result was seen. A side-by-side comparison settled them in one round.
 - **Private material stays private.** Edit history on public repos keeps text forever, so it has to be right before it is posted.
