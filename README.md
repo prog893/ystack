@@ -21,6 +21,14 @@ It rests on five habits:
 
 The section "Owner's standing decisions" starts almost empty. Each time the owner settles something ("cards never get coloured edges", "merge yourself once tests pass"), it goes there in one line, and from then on no agent asks again.
 
+## If you are a human
+
+Give your agent this line, in the project you want to set up:
+
+```
+Set up this project with ystack: read https://github.com/prog893/ystack (README, then templates/ and WHY.md) and follow its "If you are an agent" section.
+```
+
 ## If you are an agent
 
 You were pointed here to set up or follow this agreement in a project.
